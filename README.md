@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="mailto:ahasanulhamza007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://shob.app"><img src="https://img.shields.io/badge/Live-shob.app-00C6FF?style=for-the-badge&logo=rocket&logoColor=white" alt="shob.app"></a>
 </p>
 
 ## 🚀 About me
@@ -24,18 +23,6 @@ I build web apps end to end: Python and PHP on the back end, JavaScript on the f
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,php,c,html,css,django,react,mysql,sklearn,git,github,vscode&perline=13" alt="Tech stack"/>
 </p>
-
-## 📌 Featured work
-
-| Project | What it is |
-| --- | --- |
-| 🌐 [**shob.app**](https://shob.app) · [source](https://github.com/ahasanulhamza007/app) | Landing page for SHOB NEXUS, a one-app platform for rides, food, shopping and payments |
-| 🌐 [**shob.online**](https://shob.online) · [source](https://github.com/ahasanulhamza007/online) | Landing page for SHOB, smart hyperconnected open businesses |
-| 🏆 [**online-judge**](https://github.com/ahasanulhamza007/online-judge) | 160+ solutions on Codeforces, LeetCode, SPOJ, UVa, CodeChef, HackerRank and more |
-| 🌋 [**project-445**](https://github.com/ahasanulhamza007/project-445) | LANL Earthquake Prediction on Kaggle: SVM models built in Jupyter notebooks |
-| 🔬 [**project-299**](https://github.com/ahasanulhamza007/project-299) | Image super-resolution: rebuilding sharp, high-resolution images from low-resolution input |
-| 🩸 [**project-311**](https://github.com/ahasanulhamza007/project-311) | Blood donation website with campaigns, events and a donation page, backed by a SQL database |
-| 📚 [**mooc**](https://github.com/ahasanulhamza007/mooc) | Coursework from CS50, Stanford's Machine Learning and Algorithmic Design and Techniques |
 
 ## 📫 Get in touch
 
