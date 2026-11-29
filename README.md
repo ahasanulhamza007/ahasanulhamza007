@@ -30,6 +30,20 @@
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,androidstudio&perline=9" alt="Tools and platforms"/>
 </p>
 
+## 📈 Contributions
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/00c6ff/ahasanulhamza007" width="100%" alt="Contribution heatmap"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/output/github-snake.svg">
+    <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/output/github-snake.svg">
+  </picture>
+</p>
+
 ## 📫 Get in touch
 
 Want to work together or talk shop? Email me at [ahasanulhamza007@gmail.com](mailto:ahasanulhamza007@gmail.com).
