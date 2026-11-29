@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Full-stack+developer;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;Django+%C2%B7+React+%C2%B7+MySQL;Machine+learning+%2B+competitive+programming" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Full-stack+developer;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;React+%C2%B7+Next.js+%C2%B7+FastAPI+%C2%B7+Django;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -12,29 +12,43 @@
 
 <h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,php,c,cpp,java,html,css,matlab&perline=9" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,js,php,c,cpp,java,html,css,matlab&perline=9" alt="Python, JavaScript, PHP, C, C++, Java, HTML, CSS, MATLAB"/>
 </p>
 
-<h3 align="center">⚙️ Frameworks & libraries</h3>
+<h3 align="center">⚙️ Frameworks & runtimes</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=django,react,sklearn&perline=9" alt="Frameworks and libraries"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,flask&perline=9" alt="React, Next.js, Node.js, FastAPI, Django, Flask"/>
+</p>
+
+<h3 align="center">🤖 AI & machine learning</h3>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn,huggingface,ollama&perline=9" alt="scikit-learn, Hugging Face, Ollama"/>
 </p>
 
 <h3 align="center">🗄️ Databases</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql&perline=9" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,dynamodb&perline=9" alt="MySQL, PostgreSQL, MongoDB, DynamoDB"/>
+</p>
+
+<h3 align="center">☁️ Cloud</h3>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=aws,azure,digitalocean&perline=9" alt="AWS, Azure, DigitalOcean"/><img src="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/main/assets/linode.svg" alt="Linode"/>
 </p>
 
 <h3 align="center">🧰 Tools & platforms</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,androidstudio&perline=9" alt="Tools and platforms"/>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,ubuntu,vscode,androidstudio&perline=9" alt="Git, GitHub, GitLab, Docker, Linux, Ubuntu, VS Code, Android Studio"/>
+</p>
+
+<h3 align="center">🧠 Core skills</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Algorithms-203A43?style=for-the-badge" alt="Algorithms">
+  <img src="https://img.shields.io/badge/Data%20Structures-2C5364?style=for-the-badge" alt="Data Structures">
+  <img src="https://img.shields.io/badge/Machine%20Learning-0F7A9A?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Deep%20Learning-0097C4?style=for-the-badge" alt="Deep Learning">
 </p>
 
 ## 📈 Contributions
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/00c6ff/ahasanulhamza007" width="100%" alt="Contribution heatmap"/>
-</p>
 
 <p align="center">
   <picture>
