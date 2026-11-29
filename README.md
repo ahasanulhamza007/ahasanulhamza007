@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I%27m+Hamza+%F0%9F%91%8B;Independent+software+engineer;5+years+building+web%2C+mobile+%26+desktop;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+C%2B%2B+%C2%B7+C%23;React+%C2%B7+Next.js+%C2%B7+Laravel+%C2%B7+Django;Flutter+%C2%B7+Kotlin+%C2%B7+Electron+%C2%B7+Wear+OS;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I%27m+Hamza+%F0%9F%91%8B;Independent+software+engineer;5+years+building+web%2C+mobile+%26+desktop;Go+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+C%23;React+%C2%B7+Next.js+%C2%B7+Laravel+%C2%B7+Django;Flutter+%C2%B7+Kotlin+%C2%B7+Electron+%C2%B7+Wear+OS;Cloud+systems+%C2%B7+APIs;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -27,11 +27,14 @@ I start from the business problem behind each feature, and I write code the next
   Designing and shipping web, mobile, cloud and AI solutions for clients
 - 🏢 **Software Engineer, Fluxit** · *2022 – 2026*
 
+## 🧩 Systems I've worked on
+
+
 ## 🛠️ Tech stack
 
 <h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cpp,cs,java,kotlin,dart,html,css,matlab&perline=7" alt="Python, JavaScript, TypeScript, PHP, C, C++, C#, Java, Kotlin, Dart, HTML, CSS, MATLAB"/>
+  <img src="https://skillicons.dev/icons?i=go,python,js,ts,php,c,cpp,cs,java,kotlin,dart,html,css,matlab&perline=7" alt="Go, Python, JavaScript, TypeScript, PHP, C, C++, C#, Java, Kotlin, Dart, HTML, CSS, MATLAB"/>
 </p>
 
 <h3 align="center">⚙️ Frameworks & runtimes</h3>
@@ -70,6 +73,11 @@ I start from the business problem behind each feature, and I write code the next
   <img src="https://img.shields.io/badge/Data%20Structures-2C5364?style=for-the-badge" alt="Data Structures">
   <img src="https://img.shields.io/badge/Machine%20Learning-0F7A9A?style=for-the-badge" alt="Machine Learning">
   <img src="https://img.shields.io/badge/Deep%20Learning-0097C4?style=for-the-badge" alt="Deep Learning">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/System%20Design-203A43?style=for-the-badge" alt="System Design">
+  <img src="https://img.shields.io/badge/API%20Integration-0097C4?style=for-the-badge" alt="API Integration">
 </p>
 
 ## 📈 Contributions
