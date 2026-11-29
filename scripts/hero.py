@@ -23,9 +23,7 @@ def B(text, color=TEXT):
     return (text, color, True)
 
 
-ART = [""] * 10  # left column of the neofetch scene; the logo itself is drawn as pixels
-
-LOGO = [  # pixel-art "AH"
+LOGO = [  # pixel-art "AH", drawn beside the banner rows of the ssh login scene
     ".###...#...#",
     "#...#..#...#",
     "#...#..#...#",
@@ -34,14 +32,16 @@ LOGO = [  # pixel-art "AH"
     "#...#..#...#",
     "#...#..#...#",
 ]
+LOGO_ROWS = (3, 5)  # first and last scene rows the logo sits beside
+BANNER_PAD = 19  # characters of space left of the banner text for the logo
 
 
-def fetch_row(i, *info):
-    return o((ART[i].ljust(22), GREEN), *info)
+def banner(*spans):
+    return o((" " * BANNER_PAD, TEXT), *spans)
 
 
-def info(key, val, vc=TEXT):
-    return [(key.ljust(12), AMBER), (val, vc)]
+def motd(k1, v1, k2, v2, v2c=TEXT):
+    return o(("  " + k1.ljust(14), AMBER), (v1.ljust(18), TEXT), (k2.ljust(11), AMBER), (v2, v2c))
 
 
 def opt(flag, text):
@@ -69,17 +69,17 @@ def stack(group, items):
 
 SCENES = [
     [
-        ("cmd", "neofetch"),
-        fetch_row(0, B("hamza", GREEN), ("@", MUTED), B("dhaka", GREEN)),
-        fetch_row(1, ("─" * 11, MUTED)),
-        fetch_row(2, *info("Role", "Independent Software Engineer")),
-        fetch_row(3, *info("Experience", "5 years shipping software")),
-        fetch_row(4, *info("Previously", "Software Engineer @ Fluxit (2022–2026)")),
-        fetch_row(5, *info("Location", "Dhaka, Bangladesh · UTC+6")),
-        fetch_row(6, *info("Builds", "web · mobile · desktop · cloud · AI")),
-        fetch_row(7, *info("Focus", "cloud systems · real-time data")),
-        fetch_row(8, *info("Contact", "ahasanulhamza007@gmail.com", GREEN)),
-        fetch_row(9, ("███", RED), ("███", AMBER), ("███", GREEN), ("███", CYAN), ("███", BLUE), ("███", MUTED)),
+        ("cmd", "ssh hamza@dhaka"),
+        o(("Welcome to ", TEXT), B("hamza 5.0 LTS", GREEN), (" (Dhaka, Bangladesh · UTC+6)", TEXT)),
+        o(("", TEXT)),
+        banner(B("Ahasanul Hamza")),
+        banner(("Independent Software Engineer", GREEN)),
+        banner(("web · mobile · desktop · cloud · AI", CYAN)),
+        o(("", TEXT)),
+        motd("System load:", "shipping", "Previous:", "Software Engineer @ Fluxit (2022–2026)"),
+        motd("Uptime:", "5 years", "Focus:", "cloud systems · real-time data"),
+        motd("Status:", "taking projects", "Contact:", "ahasanulhamza007@gmail.com", GREEN),
+        o(("Last login: today from github.com", MUTED)),
     ],
     [
         ("cmd", "man hamza"),
@@ -221,12 +221,13 @@ for start, end, elems in items:
                          f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" '
                          f'begin="L.begin+{b:.2f}s" repeatDur="{end-b:.2f}s"/></rect>')
 
-# pixel logo for the neofetch scene, shown with that scene's output
+# pixel logo beside the banner rows of the ssh login scene, shown with the first banner row
 start0, end0, elems0 = items[0]
-b0 = next(b for kind, row, b, val in elems0 if kind == "out")
-PX, GAPPX = 11, 3
-lx = X0 + 6
-ly = round((Y0 + LH - 15 + Y0 + 9 * LH + 5) / 2 - len(LOGO) * (PX + GAPPX) / 2)
+b0 = next(b for kind, row, b, val in elems0 if kind == "out" and row == LOGO_ROWS[0])
+PX, GAPPX = 8, 2
+lx = X0 + 2 * CW
+ly = round((Y0 + LOGO_ROWS[0] * LH - 15 + Y0 + LOGO_ROWS[1] * LH + 5) / 2
+           - (len(LOGO) * (PX + GAPPX) - GAPPX) / 2)
 pix = "".join(
     f'<rect x="{lx + c*(PX+GAPPX)}" y="{ly + r*(PX+GAPPX)}" width="{PX}" height="{PX}" rx="2.5"/>'
     for r, line in enumerate(LOGO) for c, ch in enumerate(line) if ch == "#")

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/main/assets/hero.svg?v=3" width="100%" alt="Terminal: whoami prints Ahasanul Hamza, Independent Software Engineer. career.log shows Independent (2026 to now, web, mobile, desktop and cloud) and Software Engineer at Fluxit (2022 to 2026). Top stack: Go, Python, TypeScript, PHP, C#, Kotlin, Flutter, React. Focus: cloud systems, APIs, real-time data and ML.">
+  <img src="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/main/assets/hero.svg?v=4" width="100%" alt="Animated terminal. ssh hamza@dhaka opens a login banner: Ahasanul Hamza, Independent Software Engineer in Dhaka, Bangladesh, building web, mobile, desktop, cloud and AI. Previously Software Engineer at Fluxit (2022 to 2026). Focus: cloud systems and real-time data. Later sessions show a man page, help options, a career git log, the tech stack and contact details.">
 </p>
 
 ## ~/about
