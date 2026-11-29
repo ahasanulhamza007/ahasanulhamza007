@@ -1,23 +1,35 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Full-stack+developer;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;React+%C2%B7+Next.js+%C2%B7+FastAPI+%C2%B7+Django;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Software+engineer+%C2%B7+5+years+building+for+the+web;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;React+%C2%B7+Next.js+%C2%B7+FastAPI+%C2%B7+Django;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="mailto:ahasanulhamza007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+## 👨‍💻 About me
+
+Software engineer with **5 years** of experience building web applications and scaling them as they grow. I work across the stack, from React, Next.js and Vue.js interfaces to Node.js, Laravel and Django back ends, on MySQL, PostgreSQL, MongoDB and DynamoDB.
+
+- 🏗️ **Architecture:** modular, maintainable systems built on proven design patterns
+- ⚡ **Performance:** finding bottlenecks and fixing them with the right algorithms and data structures
+- ☁️ **Cloud & DevOps:** AWS and Azure, Docker and Kubernetes, CI/CD pipelines
+- 🤖 **Data & ML:** machine learning models and real-time data processing in production apps
+- 🤝 **Teamwork:** code reviews, mentoring junior developers, agile delivery
+
+I start from the business problem behind each feature, and I write code the next developer can pick up and extend.
+
 ## 🛠️ Tech stack
 
 <h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,php,c,cpp,java,html,css,matlab&perline=9" alt="Python, JavaScript, PHP, C, C++, Java, HTML, CSS, MATLAB"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cpp,java,html,css,matlab&perline=10" alt="Python, JavaScript, TypeScript, PHP, C, C++, Java, HTML, CSS, MATLAB"/>
 </p>
 
 <h3 align="center">⚙️ Frameworks & runtimes</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,flask&perline=9" alt="React, Next.js, Node.js, FastAPI, Django, Flask"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,laravel,fastapi,django,flask&perline=9" alt="React, Next.js, Vue.js, Node.js, Express, Laravel, FastAPI, Django, Flask"/>
 </p>
 
 <h3 align="center">🤖 AI & machine learning</h3>
@@ -37,7 +49,7 @@
 
 <h3 align="center">🧰 Tools & platforms</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,ubuntu,vscode,androidstudio&perline=9" alt="Git, GitHub, GitLab, Docker, Linux, Ubuntu, VS Code, Android Studio"/>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,docker,kubernetes,linux,ubuntu,vscode,androidstudio&perline=10" alt="Git, GitHub, GitLab, GitHub Actions, Docker, Kubernetes, Linux, Ubuntu, VS Code, Android Studio"/>
 </p>
 
 <h3 align="center">🧠 Core skills</h3>
