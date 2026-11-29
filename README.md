@@ -1,27 +1,33 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <a href="https://github.com/ahasanulhamza007">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;I+build+web+apps+end+to+end;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+MySQL;Machine+learning+%2B+competitive+programming;Currently+building+an+exam+platform+%F0%9F%93%9D" alt="Typing intro"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Full-stack+developer;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;Django+%C2%B7+React+%C2%B7+MySQL;Machine+learning+%2B+competitive+programming" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="mailto:ahasanulhamza007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## 🚀 About me
-
-I build web apps end to end: Python and PHP on the back end, JavaScript on the front end, MySQL underneath. I came to web development through machine learning and competitive programming.
-
-- 🔭 **Now:** building an exam and assessment platform for creating exams, grading papers and running assessments in one place
-- 🌐 **Recently:** moved a company website from static HTML to PHP and MySQL, with SMTP mail and reCAPTCHA-protected forms
-- 🧠 **Before:** machine learning and algorithms coursework, plus 160+ solved problems across 13 online judges
-
 ## 🛠️ Tech stack
 
+<h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,php,c,html,css,django,react,mysql,sklearn,git,github,vscode&perline=13" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=python,js,php,c,cpp,java,html,css,matlab&perline=9" alt="Languages"/>
+</p>
+
+<h3 align="center">⚙️ Frameworks & libraries</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,react,sklearn&perline=9" alt="Frameworks and libraries"/>
+</p>
+
+<h3 align="center">🗄️ Databases</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql&perline=9" alt="Databases"/>
+</p>
+
+<h3 align="center">🧰 Tools & platforms</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode,androidstudio&perline=9" alt="Tools and platforms"/>
 </p>
 
 ## 📫 Get in touch
