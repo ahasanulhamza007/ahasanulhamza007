@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="322" viewBox="0 0 860 322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<defs><linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="t0"><rect x="24" y="50" width="260" height="116" rx="10"/></clipPath><clipPath id="t1"><rect x="300" y="50" width="260" height="116" rx="10"/></clipPath><clipPath id="t2"><rect x="576" y="50" width="260" height="116" rx="10"/></clipPath><clipPath id="t3"><rect x="24" y="182" width="260" height="116" rx="10"/></clipPath><clipPath id="t4"><rect x="300" y="182" width="260" height="116" rx="10"/></clipPath><clipPath id="t5"><rect x="576" y="182" width="260" height="116" rx="10"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="859" height="321" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="32" font-size="12" fill="#8b949e" letter-spacing="1">WHAT I BUILD</text>
+<circle cx="718" cy="28" r="4" fill="#7ee787"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="836" y="32" text-anchor="end" font-size="12" fill="#8b949e">taking projects</text>
+<rect x="24" y="50" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="50" width="260" height="116" rx="10" fill="#79c0ff" fill-opacity="0.06" stroke="#79c0ff" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="0.0s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="-66" y="50" width="90" height="116" fill="url(#shine)" clip-path="url(#t0)"><animate attributeName="x" values="-66;284;284" keyTimes="0;0.1;1" begin="0.0s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="40" y="78" font-size="12.5" font-weight="bold" fill="#79c0ff" letter-spacing="0.5">WEB APPS</text>
+<text x="40" y="102" font-size="12" fill="#e6edf3">sites, dashboards, SaaS products</text>
+<text x="40" y="128" font-size="11.5" fill="#8b949e">React · Next.js · Vue</text>
+<text x="40" y="147" font-size="11.5" fill="#8b949e">Node · Laravel · Django · Flask</text>
+<rect x="300" y="50" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="300" y="50" width="260" height="116" rx="10" fill="#7ee787" fill-opacity="0.06" stroke="#7ee787" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="1.6s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="210" y="50" width="90" height="116" fill="url(#shine)" clip-path="url(#t1)"><animate attributeName="x" values="210;560;560" keyTimes="0;0.1;1" begin="1.6s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="316" y="78" font-size="12.5" font-weight="bold" fill="#7ee787" letter-spacing="0.5">MOBILE</text>
+<text x="316" y="102" font-size="12" fill="#e6edf3">Android phones and Wear OS</text>
+<text x="316" y="128" font-size="11.5" fill="#8b949e">Flutter · Kotlin · Dart</text>
+<text x="316" y="147" font-size="11.5" fill="#8b949e">Android · Wear OS</text>
+<rect x="576" y="50" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="576" y="50" width="260" height="116" rx="10" fill="#ffa657" fill-opacity="0.06" stroke="#ffa657" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="3.2s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="486" y="50" width="90" height="116" fill="url(#shine)" clip-path="url(#t2)"><animate attributeName="x" values="486;836;836" keyTimes="0;0.1;1" begin="3.2s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="592" y="78" font-size="12.5" font-weight="bold" fill="#ffa657" letter-spacing="0.5">DESKTOP</text>
+<text x="592" y="102" font-size="12" fill="#e6edf3">Windows and cross-platform apps</text>
+<text x="592" y="128" font-size="11.5" fill="#8b949e">Electron · C#</text>
+<text x="592" y="147" font-size="11.5" fill="#8b949e">TypeScript</text>
+<rect x="24" y="182" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="182" width="260" height="116" rx="10" fill="#a5d6ff" fill-opacity="0.06" stroke="#a5d6ff" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="4.8s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="-66" y="182" width="90" height="116" fill="url(#shine)" clip-path="url(#t3)"><animate attributeName="x" values="-66;284;284" keyTimes="0;0.1;1" begin="4.8s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="40" y="210" font-size="12.5" font-weight="bold" fill="#a5d6ff" letter-spacing="0.5">CLOUD &amp; DEVOPS</text>
+<text x="40" y="234" font-size="12" fill="#e6edf3">infra, CI/CD and containers</text>
+<text x="40" y="260" font-size="11.5" fill="#8b949e">AWS · Azure · DigitalOcean</text>
+<text x="40" y="279" font-size="11.5" fill="#8b949e">Docker · Kubernetes · Actions</text>
+<rect x="300" y="182" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="300" y="182" width="260" height="116" rx="10" fill="#ff7b72" fill-opacity="0.06" stroke="#ff7b72" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="6.4s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="210" y="182" width="90" height="116" fill="url(#shine)" clip-path="url(#t4)"><animate attributeName="x" values="210;560;560" keyTimes="0;0.1;1" begin="6.4s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="316" y="210" font-size="12.5" font-weight="bold" fill="#ff7b72" letter-spacing="0.5">APIs &amp; DATA</text>
+<text x="316" y="234" font-size="12" fill="#e6edf3">APIs, integrations, live data</text>
+<text x="316" y="260" font-size="11.5" fill="#8b949e">Go · FastAPI · Express · REST</text>
+<text x="316" y="279" font-size="11.5" fill="#8b949e">PostgreSQL · MongoDB · DynamoDB</text>
+<rect x="576" y="182" width="260" height="116" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="576" y="182" width="260" height="116" rx="10" fill="#d2a8ff" fill-opacity="0.06" stroke="#d2a8ff" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.15;0.2;1" begin="8.0s" dur="9.6s" repeatCount="indefinite"/></rect>
+<rect x="486" y="182" width="90" height="116" fill="url(#shine)" clip-path="url(#t5)"><animate attributeName="x" values="486;836;836" keyTimes="0;0.1;1" begin="8.0s" dur="9.6s" repeatCount="indefinite"/></rect>
+<text x="592" y="210" font-size="12.5" font-weight="bold" fill="#d2a8ff" letter-spacing="0.5">AI / ML</text>
+<text x="592" y="234" font-size="12" fill="#e6edf3">ML models and LLM features</text>
+<text x="592" y="260" font-size="11.5" fill="#8b949e">scikit-learn · Hugging Face</text>
+<text x="592" y="279" font-size="11.5" fill="#8b949e">Ollama · local LLMs</text>
+</svg>

@@ -55,10 +55,6 @@ def commit(h, year, msg, head=False):
     return o(*spans)
 
 
-def tree(prefix, name, note):
-    return o((prefix, MUTED), (name.ljust(21 - len(prefix)), BLUE), (note, TEXT))
-
-
 def pod(name, age="5y"):
     return o((name.ljust(24), TEXT), ("1/1     ", TEXT), ("Running   ", GREEN), (age, MUTED))
 
@@ -77,7 +73,7 @@ SCENES = [
         banner(("web · mobile · desktop · cloud · AI", CYAN)),
         o(("", TEXT)),
         motd("System load:", "shipping", "Previous:", "Software Engineer @ Fluxit (2022–2026)"),
-        motd("Uptime:", "5 years", "Focus:", "cloud systems · real-time data"),
+        motd("Uptime:", "5 years", "Focus:", "cloud systems · APIs · real-time data"),
         motd("Status:", "taking projects", "Contact:", "ahasanulhamza007@gmail.com", GREEN),
         o(("Last login: today from github.com", MUTED)),
     ],
@@ -90,6 +86,9 @@ SCENES = [
         o(("     hamza ", GREEN), ("[--web] [--mobile] [--desktop] [--cloud] [--ai] ", BLUE), ("<problem>", AMBER)),
         o(B("DESCRIPTION")),
         o(("     Builds web, mobile and desktop applications and the cloud systems", TEXT)),
+        o(("     behind them: ", TEXT), ("APIs, integrations and real-time data", GREEN), (" that hold up as", TEXT)),
+        o(("     they grow. Keeps the architecture simple, fixes bottlenecks with the", TEXT)),
+        o(("     right algorithm, and writes code the next dev can extend.", TEXT)),
     ],
     [
         ("cmd", "hamza --help"),
@@ -112,9 +111,6 @@ SCENES = [
         commit("0b4e7aa", "2021", "init: start shipping software"),
         ("cmd", "uptime"),
         o((" up 5 years", GREEN), (",  load average: ", MUTED), ("web  mobile  cloud", TEXT)),
-    ],
-    [
-        o(("7 directories, all shipped", MUTED)),
     ],
     [
         ("cmd", "ls ~/stack/*"),

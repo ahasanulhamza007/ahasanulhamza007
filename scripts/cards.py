@@ -7,7 +7,7 @@ os.makedirs(OUT, exist_ok=True)
 
 BG, PANEL, BORDER = "#0d1117", "#161b22", "#30363d"
 TEXT, MUTED = "#e6edf3", "#8b949e"
-GREEN, BLUE, AMBER, RED, CYAN = "#7ee787", "#79c0ff", "#ffa657", "#ff7b72", "#a5d6ff"
+GREEN, BLUE, AMBER, RED, CYAN, PURPLE = "#7ee787", "#79c0ff", "#ffa657", "#ff7b72", "#a5d6ff", "#d2a8ff"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
 
 
@@ -18,63 +18,47 @@ def write(name, body, w, h):
         f.write(svg)
 
 
-# ---------------------------------------------------------------- hero terminal
-def hero():
-    W, X0, XC, LH, Y0, CW, FS = 860, 28, 50, 27, 76, 9, 15
-    TYPE = 0.06
-    script = [
-        ("cmd", "whoami"),
-        ("out", [("Ahasanul Hamza", TEXT, True), ("  ·  ", MUTED, False), ("Independent Software Engineer", GREEN, False)]),
-        ("cmd", "cat career.log"),
-        ("out", [("2026 → now   ", AMBER, False), ("Independent · web · mobile · desktop · cloud", TEXT, False)]),
-        ("out", [("2022 → 2026  ", AMBER, False), ("Software Engineer @ Fluxit", TEXT, False)]),
-        ("cmd", "ls ~/stack --top"),
-        ("out", [("go  python  typescript  php  c#  kotlin  flutter  react", BLUE, False)]),
-        ("cmd", "echo $FOCUS"),
-        ("out", [("cloud systems · APIs · real-time data · ML", TEXT, False)]),
-        ("end", None),
+# ---------------------------------------------------------------- services grid
+def services():
+    tiles = [
+        ("WEB APPS", BLUE, "sites, dashboards, SaaS products", ["React · Next.js · Vue", "Node · Laravel · Django · Flask"]),
+        ("MOBILE", GREEN, "Android phones and Wear OS", ["Flutter · Kotlin · Dart", "Android · Wear OS"]),
+        ("DESKTOP", AMBER, "Windows and cross-platform apps", ["Electron · C#", "TypeScript"]),
+        ("CLOUD & DEVOPS", CYAN, "infra, CI/CD and containers", ["AWS · Azure · DigitalOcean", "Docker · Kubernetes · Actions"]),
+        ("APIs & DATA", RED, "APIs, integrations, live data", ["Go · FastAPI · Express · REST", "PostgreSQL · MongoDB · DynamoDB"]),
+        ("AI / ML", PURPLE, "ML models and LLM features", ["scikit-learn · Hugging Face", "Ollama · local LLMs"]),
     ]
-    H = Y0 + LH * (len(script) - 1) + 34
-    parts = [
+    W, M, GAP, TW, TH, TOP = 860, 24, 16, 260, 116, 50
+    STEP = 1.6  # seconds each tile stays lit
+    P = STEP * len(tiles)
+    H = TOP + 2 * TH + GAP + M
+    defs, p = [], [
         f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="12" fill="{BG}" stroke="{BORDER}"/>',
-        f'<path d="M0.5 36 V12.5 a12 12 0 0 1 12 -12 H{W-12.5} a12 12 0 0 1 12 12 V36 Z" fill="{PANEL}"/>',
-        f'<line x1="0.5" y1="36" x2="{W-0.5}" y2="36" stroke="{BORDER}"/>',
-        f'<circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>',
-        f'<text x="{W/2}" y="23" text-anchor="middle" font-size="13" fill="{MUTED}">hamza@dhaka: ~</text>',
+        f'<text x="{M}" y="32" font-size="12" fill="{MUTED}" letter-spacing="1">WHAT I BUILD</text>',
+        f'<circle cx="{W-M-118}" cy="28" r="4" fill="{GREEN}"><animate attributeName="opacity" values="1;0.25;1" '
+        f'dur="2s" repeatCount="indefinite"/></circle>',
+        f'<text x="{W-M}" y="32" text-anchor="end" font-size="12" fill="{MUTED}">taking projects</text>',
     ]
-    defs = []
-    t = 0.5
-    for i, (kind, val) in enumerate(script):
-        y = Y0 + i * LH
-        if kind in ("cmd", "end"):
-            begin = "0s" if i == 0 else f"{t:.2f}s"
-            vis = "" if i == 0 else 'opacity="0"'
-            reveal = "" if i == 0 else f'<set attributeName="opacity" to="1" begin="{begin}" fill="freeze"/>'
-            parts.append(f'<g {vis}>{reveal}<text x="{X0}" y="{y}" font-size="{FS}" fill="{GREEN}" font-weight="bold">❯</text></g>')
-        if kind == "cmd":
-            n = len(val)
-            dur = n * TYPE
-            vals = ";".join(str(k * CW) for k in range(n + 1))
-            keys = ";".join(f"{k/n:.4f}" for k in range(n + 1))
-            defs.append(f'<clipPath id="c{i}"><rect x="{XC}" y="{y-17}" height="24" width="0">'
-                        f'<animate attributeName="width" values="{vals}" keyTimes="{keys}" calcMode="discrete" '
-                        f'begin="{t:.2f}s" dur="{dur:.2f}s" fill="freeze"/></rect></clipPath>')
-            parts.append(f'<text x="{XC}" y="{y}" font-size="{FS}" fill="{TEXT}" textLength="{n*CW}" '
-                         f'lengthAdjust="spacingAndGlyphs" clip-path="url(#c{i})">{esc(val)}</text>')
-            t += dur + 0.3
-        elif kind == "out":
-            spans = "".join(
-                f'<tspan fill="{c}"{" font-weight=\"bold\"" if b else ""}>{esc(s)}</tspan>' for s, c, b in val)
-            parts.append(f'<g opacity="0"><set attributeName="opacity" to="1" begin="{t:.2f}s" fill="freeze"/>'
-                         f'<text x="{X0}" y="{y}" font-size="{FS}" xml:space="preserve">{spans}</text></g>')
-            t += 0.18
-            if i + 1 < len(script) and script[i + 1][0] != "out":
-                t += 0.45
-        else:  # end: blinking cursor
-            parts.append(f'<rect x="{XC}" y="{y-14}" width="{CW}" height="18" fill="{GREEN}" opacity="0">'
-                         f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" '
-                         f'begin="{t:.2f}s" repeatCount="indefinite"/></rect>')
-    write("hero.svg", f"<defs>{''.join(defs)}</defs>\n" + "\n".join(parts), W, H)
+    defs.append('<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">'
+                '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.09"/>'
+                '<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
+    for i, (title, color, desc, tech) in enumerate(tiles):
+        x, y = M + (i % 3) * (TW + GAP), TOP + (i // 3) * (TH + GAP)
+        p.append(f'<rect x="{x}" y="{y}" width="{TW}" height="{TH}" rx="10" fill="{PANEL}" stroke="{BORDER}"/>')
+        # lit state: accent border and tint while this tile's turn lasts, then a shine sweeps across it
+        lit = f'begin="{i*STEP:.1f}s" dur="{P:.1f}s" repeatCount="indefinite"'
+        p.append(f'<rect x="{x}" y="{y}" width="{TW}" height="{TH}" rx="10" fill="{color}" fill-opacity="0.06" '
+                 f'stroke="{color}" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" '
+                 f'keyTimes="0;0.03;0.15;0.2;1" {lit}/></rect>')
+        defs.append(f'<clipPath id="t{i}"><rect x="{x}" y="{y}" width="{TW}" height="{TH}" rx="10"/></clipPath>')
+        p.append(f'<rect x="{x-90}" y="{y}" width="90" height="{TH}" fill="url(#shine)" clip-path="url(#t{i})">'
+                 f'<animate attributeName="x" values="{x-90};{x+TW};{x+TW}" keyTimes="0;0.1;1" {lit}/></rect>')
+        p.append(f'<text x="{x+16}" y="{y+28}" font-size="12.5" font-weight="bold" fill="{color}" '
+                 f'letter-spacing="0.5">{esc(title)}</text>')
+        p.append(f'<text x="{x+16}" y="{y+52}" font-size="12" fill="{TEXT}">{esc(desc)}</text>')
+        for k, line in enumerate(tech):
+            p.append(f'<text x="{x+16}" y="{y+78+k*19}" font-size="11.5" fill="{MUTED}">{esc(line)}</text>')
+    write("services.svg", f"<defs>{''.join(defs)}</defs>\n" + "\n".join(p), W, H)
 
 
 # ---------------------------------------------------------------- stack card
@@ -111,5 +95,5 @@ def stack():
     write("stack.svg", bg + "\n" + "\n".join(body), W, H)
 
 
-hero(); stack()
+services(); stack()
 print("ok")
