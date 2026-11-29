@@ -20,6 +20,12 @@ Software engineer with **5 years** of experience building web applications and s
 
 I start from the business problem behind each feature, and I write code the next developer can pick up and extend.
 
+## 💼 Experience
+
+- 🚀 **Independent Software Engineer** · *2026 – present*<br>
+  Designing and shipping web, cloud and AI solutions for clients
+- 🏢 **Software Engineer, Fluxit** · *2022 – 2026*
+
 ## 🛠️ Tech stack
 
 <h3 align="center">💻 Languages</h3>
