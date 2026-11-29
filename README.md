@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;Software+engineer+%C2%B7+5+years+building+for+the+web;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+C%2B%2B;React+%C2%B7+Next.js+%C2%B7+FastAPI+%C2%B7+Django;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I%27m+Hamza+%F0%9F%91%8B;Independent+software+engineer;5+years+building+web%2C+mobile+%26+desktop;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+C%2B%2B+%C2%B7+C%23;React+%C2%B7+Next.js+%C2%B7+Laravel+%C2%B7+Django;Flutter+%C2%B7+Kotlin+%C2%B7+Electron+%C2%B7+Wear+OS;Machine+learning+%C2%B7+Deep+learning+%C2%B7+LLMs;AWS+%C2%B7+Azure+%C2%B7+DigitalOcean+%C2%B7+Linode" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -10,10 +10,11 @@
 
 ## 👨‍💻 About me
 
-Software engineer with **5 years** of experience building web applications and scaling them as they grow. I work across the stack, from React, Next.js and Vue.js interfaces to Node.js, Laravel and Django back ends, on MySQL, PostgreSQL, MongoDB and DynamoDB.
+Software engineer with **5 years** of experience building web, mobile and desktop applications and scaling them as they grow. I work across the stack, from React, Next.js and Vue.js interfaces to Node.js, Laravel and Django back ends, on MySQL, PostgreSQL, MongoDB and DynamoDB.
 
 - 🏗️ **Architecture:** modular, maintainable systems built on proven design patterns
 - ⚡ **Performance:** finding bottlenecks and fixing them with the right algorithms and data structures
+- 📱 **Mobile & desktop:** Flutter and Kotlin apps for Android phones and Wear OS watches, plus desktop apps with Electron and C#
 - ☁️ **Cloud & DevOps:** AWS and Azure, Docker and Kubernetes, CI/CD pipelines
 - 🤖 **Data & ML:** machine learning models and real-time data processing in production apps
 - 🤝 **Teamwork:** code reviews, mentoring junior developers, agile delivery
@@ -23,19 +24,24 @@ I start from the business problem behind each feature, and I write code the next
 ## 💼 Experience
 
 - 🚀 **Independent Software Engineer** · *2026 – present*<br>
-  Designing and shipping web, cloud and AI solutions for clients
+  Designing and shipping web, mobile, cloud and AI solutions for clients
 - 🏢 **Software Engineer, Fluxit** · *2022 – 2026*
 
 ## 🛠️ Tech stack
 
 <h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cpp,java,html,css,matlab&perline=10" alt="Python, JavaScript, TypeScript, PHP, C, C++, Java, HTML, CSS, MATLAB"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cpp,cs,java,kotlin,dart,html,css,matlab&perline=7" alt="Python, JavaScript, TypeScript, PHP, C, C++, C#, Java, Kotlin, Dart, HTML, CSS, MATLAB"/>
 </p>
 
 <h3 align="center">⚙️ Frameworks & runtimes</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,laravel,fastapi,django,flask&perline=9" alt="React, Next.js, Vue.js, Node.js, Express, Laravel, FastAPI, Django, Flask"/>
+</p>
+
+<h3 align="center">📱 Mobile & desktop</h3>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=flutter,android,electron&perline=9" alt="Flutter, Android, Electron"/><img src="https://raw.githubusercontent.com/ahasanulhamza007/ahasanulhamza007/main/assets/wearos.svg" alt="Wear OS"/>
 </p>
 
 <h3 align="center">🤖 AI & machine learning</h3>
