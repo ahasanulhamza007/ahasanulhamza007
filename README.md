@@ -1,14 +1,17 @@
-<h1 align="center">Hi, I'm Hamza 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Ahasanul%20Hamza&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Dhaka,%20Bangladesh&descAlignY=56&descSize=18" width="100%" alt="Ahasanul Hamza"/>
 
 <p align="center">
-  <b>Full-stack developer</b> · Dhaka, Bangladesh
+  <a href="https://github.com/ahasanulhamza007">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;I+build+web+apps+end+to+end;Python+%C2%B7+JavaScript+%C2%B7+PHP+%C2%B7+MySQL;Machine+learning+%2B+competitive+programming;Currently+building+an+exam+platform+%F0%9F%93%9D" alt="Typing intro"/>
+  </a>
 </p>
 
 <p align="center">
   <a href="mailto:ahasanulhamza007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://shob.app"><img src="https://img.shields.io/badge/Live-shob.app-00C6FF?style=for-the-badge&logo=rocket&logoColor=white" alt="shob.app"></a>
 </p>
 
----
+## 🚀 About me
 
 I build web apps end to end: Python and PHP on the back end, JavaScript on the front end, MySQL underneath. I came to web development through machine learning and competitive programming.
 
@@ -16,26 +19,13 @@ I build web apps end to end: Python and PHP on the back end, JavaScript on the f
 - 🌐 **Recently:** moved a company website from static HTML to PHP and MySQL, with SMTP mail and reCAPTCHA-protected forms
 - 🧠 **Before:** machine learning and algorithms coursework, plus 160+ solved problems across 13 online judges
 
-## 🛠️ Tech
+## 🛠️ Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,php,c,html,css,django,react,mysql,sklearn,git,github,vscode&perline=13" alt="Tech stack"/>
 </p>
 
-## 📌 Featured
+## 📌 Featured work
 
 | Project | What it is |
 | --- | --- |
@@ -50,3 +40,5 @@ I build web apps end to end: Python and PHP on the back end, JavaScript on the f
 ## 📫 Get in touch
 
 Want to work together or talk shop? Email me at [ahasanulhamza007@gmail.com](mailto:ahasanulhamza007@gmail.com).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt=""/>
