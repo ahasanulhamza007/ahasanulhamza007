@@ -1,87 +1,159 @@
-"""Generate the looping terminal hero SVG: several scenes that cycle forever."""
-import os, sys
+"""Generate the looping terminal hero SVG: the whole bio, told as shell sessions.
+
+Usage: python3 scripts/hero.py assets/hero.svg
+"""
+import sys
 from xml.sax.saxutils import escape as esc
 
 OUT = sys.argv[1]
 BG, PANEL, BORDER = "#0d1117", "#161b22", "#30363d"
 TEXT, MUTED = "#e6edf3", "#8b949e"
-GREEN, BLUE, AMBER, CYAN = "#7ee787", "#79c0ff", "#ffa657", "#a5d6ff"
+GREEN, BLUE, AMBER, CYAN, RED = "#7ee787", "#79c0ff", "#ffa657", "#a5d6ff", "#ff7b72"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
 
-W, X0, XC, LH, Y0, CW, FS = 860, 28, 50, 27, 76, 9, 15
-TYPE, HOLD = 0.055, 2.8
+W, X0, XC, LH, Y0, CW, FS = 860, 28, 50, 25, 74, 9, 15
+TYPE, HOLD, READ_CPS = 0.055, 2.6, 45
 
 
 def o(*spans):
     return ("out", list(spans))
 
 
-def kv(key, val, kc=AMBER, width=15):
-    return o((key.ljust(width), kc), (val, TEXT))
+def B(text, color=TEXT):
+    return (text, color, True)
+
+
+ART = [""] * 10  # left column of the neofetch scene; the logo itself is drawn as pixels
+
+LOGO = [  # pixel-art "AH"
+    ".###...#...#",
+    "#...#..#...#",
+    "#...#..#...#",
+    "#####..#####",
+    "#...#..#...#",
+    "#...#..#...#",
+    "#...#..#...#",
+]
+
+
+def fetch_row(i, *info):
+    return o((ART[i].ljust(22), GREEN), *info)
+
+
+def info(key, val, vc=TEXT):
+    return [(key.ljust(12), AMBER), (val, vc)]
+
+
+def opt(flag, text):
+    return o(("  " + flag.ljust(17), BLUE), (text, TEXT))
+
+
+def commit(h, year, msg, head=False):
+    spans = [("* ", AMBER), (h + "  ", AMBER), (year + "  ", MUTED), (msg, TEXT)]
+    if head:
+        spans.append(("  (HEAD -> main)", CYAN))
+    return o(*spans)
+
+
+def tree(prefix, name, note):
+    return o((prefix, MUTED), (name.ljust(21 - len(prefix)), BLUE), (note, TEXT))
+
+
+def pod(name, age="5y"):
+    return o((name.ljust(24), TEXT), ("1/1     ", TEXT), ("Running   ", GREEN), (age, MUTED))
+
+
+def stack(group, items):
+    return o((group.ljust(12), AMBER), (items, TEXT))
 
 
 SCENES = [
     [
-        ("cmd", "whoami"),
-        o(("Ahasanul Hamza", TEXT, True), ("  ·  ", MUTED), ("Independent Software Engineer", GREEN), ("  ·  Dhaka, Bangladesh", MUTED)),
-        ("cmd", "cat career.log"),
-        o(("2026 → now   ", AMBER), ("Independent Software Engineer", TEXT, True)),
-        o(("             designing and shipping web, mobile, cloud and AI solutions for clients", MUTED)),
-        o(("2022 → 2026  ", AMBER), ("Software Engineer @ Fluxit", TEXT, True)),
-        ("cmd", "echo $FOCUS"),
-        o(("cloud systems · APIs · real-time data · ML", GREEN)),
+        ("cmd", "neofetch"),
+        fetch_row(0, B("hamza", GREEN), ("@", MUTED), B("dhaka", GREEN)),
+        fetch_row(1, ("─" * 11, MUTED)),
+        fetch_row(2, *info("Role", "Independent Software Engineer")),
+        fetch_row(3, *info("Experience", "5 years shipping software")),
+        fetch_row(4, *info("Previously", "Software Engineer @ Fluxit (2022–2026)")),
+        fetch_row(5, *info("Location", "Dhaka, Bangladesh · UTC+6")),
+        fetch_row(6, *info("Builds", "web · mobile · desktop · cloud · AI")),
+        fetch_row(7, *info("Focus", "cloud systems · real-time data")),
+        fetch_row(8, *info("Contact", "ahasanulhamza007@gmail.com", GREEN)),
+        fetch_row(9, ("███", RED), ("███", AMBER), ("███", GREEN), ("███", CYAN), ("███", BLUE), ("███", MUTED)),
     ],
     [
-        ("cmd", "cat about.md"),
-        o(("Software engineer with ", TEXT), ("5 years", AMBER, True), (" of experience building web, mobile and", TEXT)),
-        o(("desktop applications, and the cloud systems behind them.", TEXT)),
-        o(("I care about architecture that stays simple as it grows, and code the next", TEXT)),
-        o(("developer can pick up. I review code, mentor juniors and work in agile teams.", TEXT)),
+        ("cmd", "man hamza"),
+        o(("HAMZA(1)                       User Commands                       HAMZA(1)", MUTED)),
+        o(B("NAME")),
+        o(("     hamza", GREEN), (" - independent software engineer, 5 years of building software", TEXT)),
+        o(B("SYNOPSIS")),
+        o(("     hamza ", GREEN), ("[--web] [--mobile] [--desktop] [--cloud] [--ai] ", BLUE), ("<problem>", AMBER)),
+        o(B("DESCRIPTION")),
+        o(("     Builds web, mobile and desktop applications and the cloud systems", TEXT)),
     ],
     [
-        ("cmd", "cat expertise.txt"),
-        kv("architecture", "modular, maintainable systems built on proven design patterns"),
-        kv("performance", "finding bottlenecks, fixing them with the right algorithms"),
-        kv("mobile", "Flutter and Kotlin apps for Android phones and Wear OS watches"),
-        kv("desktop", "Electron and C# desktop apps"),
-        kv("cloud/devops", "AWS, Azure, Docker, Kubernetes, CI/CD pipelines"),
-        kv("data & ml", "ML models and real-time data processing in production"),
-        kv("teamwork", "code reviews, mentoring, agile delivery"),
+        ("cmd", "hamza --help"),
+        o(("Usage: ", MUTED), ("hamza ", GREEN), ("[OPTIONS] ", BLUE), ("<problem>", AMBER)),
+        o(("Options:", MUTED)),
+        opt("--architecture", "modular, maintainable systems on proven design patterns"),
+        opt("--performance", "find the bottleneck, fix it with the right algorithm"),
+        opt("--mobile", "Flutter and Kotlin apps for Android phones and Wear OS"),
+        opt("--desktop", "Electron and C# desktop apps"),
+        opt("--cloud", "AWS, Azure, Docker, Kubernetes, CI/CD pipelines"),
+        opt("--ai", "ML models, LLMs with Hugging Face and Ollama"),
+        opt("--team", "code reviews, mentoring juniors, agile delivery"),
     ],
     [
-        ("cmd", "cat built.log"),
+        ("cmd", "git log --oneline career"),
+        commit("a7c3e91", "2026", "ship client work: cloud systems, APIs, real-time data", head=True),
+        commit("5d2b8f0", "2026", "go independent: web, mobile, cloud and AI for clients"),
+        commit("3e9a1c4", "2026", "merge: 4 years at Fluxit"),
+        commit("91f0d2a", "2022", "join Fluxit as Software Engineer"),
+        commit("0b4e7aa", "2021", "init: start shipping software"),
+        ("cmd", "uptime"),
+        o((" up 5 years", GREEN), (",  load average: ", MUTED), ("web  mobile  cloud", TEXT)),
     ],
     [
-        ("cmd", "ls ~/stack"),
-        o(("go  python  typescript  javascript  php  c#  kotlin  dart", BLUE)),
-        o(("react  next.js  vue  node  laravel  django  fastapi  flutter", CYAN)),
-        ("cmd", "docker compose up -d"),
-        o(("✔ ", GREEN), ("api        ", TEXT), ("Started", MUTED)),
-        o(("✔ ", GREEN), ("worker     ", TEXT), ("Started", MUTED)),
-        o(("✔ ", GREEN), ("postgres   ", TEXT), ("Healthy", GREEN)),
+        o(("7 directories, all shipped", MUTED)),
     ],
     [
-        ("cmd", "kubectl get pods"),
-        o(("NAME           READY   STATUS", MUTED)),
-        o(("router-5b2d    1/1     ", TEXT), ("Running", GREEN)),
+        ("cmd", "ls ~/stack/*"),
+        stack("languages/", "go python typescript javascript php c# c++ java kotlin dart sql"),
+        stack("web/", "react next.js vue node express laravel fastapi django flask"),
+        stack("mobile/", "flutter android wear-os"),
+        stack("desktop/", "electron c#"),
+        stack("data/", "postgresql mysql mongodb dynamodb"),
+        stack("cloud/", "aws azure digitalocean linode"),
+        stack("devops/", "docker kubernetes github-actions gitlab linux"),
+        stack("ai/", "scikit-learn hugging-face ollama"),
     ],
     [
-        ("cmd", 'ollama run llama3 "say hi to visitors"'),
-        o(("Hi there! Thanks for stopping by.", TEXT)),
-        ("cmd", 'git commit -m "ship it"'),
-        o(("[main 3f2a9c1] ship it", MUTED)),
-        ("cmd", "cat contact.txt"),
-        kv("email", "ahasanulhamza007@gmail.com", GREEN, 8),
-        kv("based", "Dhaka, Bangladesh · working worldwide", GREEN, 8),
-        ("cmd", "git push"),
+        ("cmd", "kubectl get pods -n hamza"),
+        o(("NAME                    READY   STATUS    AGE", MUTED)),
+        pod("architecture-7f9c"),
+        pod("performance-2d8a"),
+        pod("code-review-5b2d"),
+        pod("mentoring-3c1a"),
+        pod("agile-delivery-9e4f"),
+        pod("problem-solving-6b0e"),
+    ],
+    [
+        ("cmd", 'ollama run llama3 "describe hamza in one line"'),
+        o(("Builds web, mobile and cloud software that stays simple as it grows.", CYAN)),
+        ("cmd", "hamza contact --json"),
+        o(("{", MUTED)),
+        o(('  "email": ', BLUE), ('"ahasanulhamza007@gmail.com"', GREEN), (",", MUTED)),
+        o(('  "location": ', BLUE), ('"Dhaka, Bangladesh"', GREEN), (",", MUTED)),
+        o(('  "timezone": ', BLUE), ('"UTC+6"', GREEN)),
+        o(("}", MUTED)),
+        ("cmd", "git push origin future"),
         o(("✔ ", GREEN), ("deployed", GREEN), ("  ·  thanks for reading", MUTED)),
     ],
 ]
 
 ROWS = max(len(s) for s in SCENES) + 1
-H = Y0 + LH * (ROWS - 1) + 34
+H = Y0 + LH * (ROWS - 1) + 30
 
-# ---- timeline
 items, t = [], 0.0
 for scene in SCENES:
     start = t
@@ -97,12 +169,12 @@ for scene in SCENES:
             t += len(val) * TYPE + 0.3
         else:
             elems.append(("out", row, t, val))
-            t += 0.16
+            t += 0.12
     t += 0.4
     elems.append(("prompt", len(scene), t, None))
     elems.append(("cursor", len(scene), t, None))
-    chars = sum(len(s[0]) for kind, val in scene if kind == "out" for s in val)
-    end = t + HOLD + chars / 45
+    chars = sum(len(s[0].strip()) for kind, val in scene if kind == "out" for s in val)
+    end = t + HOLD + chars / READ_CPS
     items.append((start, end, elems))
     t = end
 T = t
@@ -114,7 +186,7 @@ parts += [
     f'<path d="M0.5 36 V12.5 a12 12 0 0 1 12 -12 H{W-12.5} a12 12 0 0 1 12 12 V36 Z" fill="{PANEL}"/>',
     f'<line x1="0.5" y1="36" x2="{W-0.5}" y2="36" stroke="{BORDER}"/>',
     '<circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>',
-    f'<text x="{W/2}" y="23" text-anchor="middle" font-size="13" fill="{MUTED}">hamza@dhaka: ~</text>',
+    f'<text x="{W/2}" y="23" text-anchor="middle" font-size="13" fill="{MUTED}">hamza@dhaka: ~ — zsh</text>',
 ]
 
 
@@ -149,9 +221,24 @@ for start, end, elems in items:
                          f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" '
                          f'begin="L.begin+{b:.2f}s" repeatDur="{end-b:.2f}s"/></rect>')
 
+# pixel logo for the neofetch scene, shown with that scene's output
+start0, end0, elems0 = items[0]
+b0 = next(b for kind, row, b, val in elems0 if kind == "out")
+PX, GAPPX = 11, 3
+lx = X0 + 6
+ly = round((Y0 + LH - 15 + Y0 + 9 * LH + 5) / 2 - len(LOGO) * (PX + GAPPX) / 2)
+pix = "".join(
+    f'<rect x="{lx + c*(PX+GAPPX)}" y="{ly + r*(PX+GAPPX)}" width="{PX}" height="{PX}" rx="2.5"/>'
+    for r, line in enumerate(LOGO) for c, ch in enumerate(line) if ch == "#")
+lw, lh = len(LOGO[0]) * (PX + GAPPX), len(LOGO) * (PX + GAPPX)
+defs.append(f'<linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="{lx}" y1="{ly}" x2="{lx+lw}" y2="{ly+lh}">'
+            f'<stop offset="0" stop-color="{GREEN}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient>')
+parts.append(shown(b0, end0, f'<g fill="url(#lg)">{pix}</g>'))
+
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{MONO}">\n'
        f'<title>Ahasanul Hamza: Independent Software Engineer</title>\n<defs>{"".join(defs)}</defs>\n'
        + "\n".join(parts) + "\n</svg>\n")
 with open(OUT, "w", encoding="utf-8", newline="\n") as f:
     f.write(svg)
-print(f"loop {T:.1f}s, height {H}, scene ends:", [round(e, 1) for _, e, _ in items])
+longest = max(sum(len(s[0]) for s in val) for sc in SCENES for kind, val in sc if kind == "out")
+print(f"loop {T:.0f}s, {len(SCENES)} scenes, height {H}, longest line {longest} chars")
