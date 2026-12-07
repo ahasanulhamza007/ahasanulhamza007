@@ -385,7 +385,8 @@
 <rect x="776" y="132" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04"/>
 <rect x="776" y="146" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04"/>
 <rect x="790" y="62" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04"/>
-<rect class="now" x="788" y="60" width="15" height="15" rx="4" fill="none" stroke="#7ee787" stroke-width="1.5"/>
+<rect x="790" y="76" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04"/>
+<rect class="now" x="788" y="74" width="15" height="15" rx="4" fill="none" stroke="#7ee787" stroke-width="1.5"/>
 <rect class="beam" x="28" y="57" width="34" height="105" fill="url(#beam)"/>
 <rect class="f" style="animation-delay:0.97s" x="230" y="76" width="11" height="11" rx="2.5" fill="#eafff0"/>
 <rect class="f" style="animation-delay:0.97s" x="230" y="146" width="11" height="11" rx="2.5" fill="#eafff0"/>
